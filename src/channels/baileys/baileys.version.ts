@@ -4,7 +4,7 @@
 // Falls back to bundled version on failure.
 // ============================================================
 
-import { fetchLatestBaileysVersion } from "@whiskeysockets/baileys";
+import { fetchLatestBaileysVersion, fetchLatestWaWebVersion } from "@whiskeysockets/baileys";
 import { eq } from "drizzle-orm";
 import { db } from "../../db/client.js";
 import { waVersionCache } from "../../db/schema.js";
@@ -18,6 +18,17 @@ const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 export interface WaVersion {
   version: [number, number, number];
   isLatest: boolean;
+}
+
+/** WhatsApp can reject a version that the Baileys repository still advertises. */
+async function fetchCurrentWaVersion(): Promise<WaVersion> {
+  const result = await fetchLatestWaWebVersion({
+    signal: AbortSignal.timeout(15_000),
+  });
+  if (!result.isLatest) {
+    throw new Error("WhatsApp Web did not provide its current version");
+  }
+  return { version: result.version, isLatest: true };
 }
 
 /**
@@ -37,7 +48,7 @@ export async function getWaVersion(): Promise<WaVersion> {
 
   // Fetch from network
   try {
-    const { version, isLatest } = await fetchLatestBaileysVersion();
+    const { version, isLatest } = await fetchCurrentWaVersion();
 
     // Upsert cache
     await db
@@ -81,7 +92,7 @@ export async function getWaVersion(): Promise<WaVersion> {
  * Force refresh the version cache (used by maintenance job).
  */
 export async function refreshWaVersion(): Promise<WaVersion> {
-  const { version, isLatest } = await fetchLatestBaileysVersion();
+  const { version, isLatest } = await fetchCurrentWaVersion();
 
   await db
     .insert(waVersionCache)
