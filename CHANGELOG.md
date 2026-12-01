@@ -55,6 +55,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Baileys version discovery and maintenance refreshes now use the current WhatsApp Web revision
+  instead of the potentially stale version advertised by the Baileys repository, avoiding rejected
+  connections when the revisions diverge. A failed live lookup preserves the existing cache without
+  extending its lifetime; installs without a cache retain the library fallback. Fresh cached values
+  still use the existing 24-hour TTL.
+
 - Group status retries no longer resend the inner message as a normal group message. rc14 caches
   the pre-patch payload and skips `patchMessageBeforeSending` when a retry names `participant`.
   The wrap is now based on `contextInfo.isGroupStatus` and is idempotent for an existing
