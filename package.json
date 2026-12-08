@@ -36,10 +36,7 @@
     "bullmq",
     "llm",
     "automation",
-    "agent-tools",
-    "google-adk",
-    "langchain",
-    "claude"
+    "agent-tools"
   ],
   "license": "MIT",
   "engines": {
