@@ -179,7 +179,7 @@ Tools marked **Baileys only** are not available on Cloud API instances.
 
 ## 2. Tools Reference
 
-WA MCP exposes **169 tools** grouped by domain. All tools return MCP-standard responses.
+WA MCP exposes **195 tools** grouped by domain. This reference details 169 of them; the 26 added later are listed in [TOOLS.md](TOOLS.md#additional-tools). All tools return MCP-standard responses.
 `WA_INSTANCE_WEBHOOK_TOOLS_ENABLED=true` adds three #142 instance webhook tools.
 
 ### Success Response Format
@@ -4134,9 +4134,9 @@ agent = Agent(
 # The agent now handles WhatsApp conversations autonomously
 ```
 
-### 6.2 Claude Desktop (JSON config)
+### 6.2 Remote MCP clients (Streamable HTTP, JSON config)
 
-Add to your Claude Desktop MCP configuration:
+Add to your MCP client configuration:
 
 ```json
 {
@@ -4152,7 +4152,7 @@ Add to your Claude Desktop MCP configuration:
 }
 ```
 
-Once configured, the client will auto-discover all 158 WA MCP tools and can interact with WhatsApp directly.
+Once configured, the client will auto-discover all WA MCP tools and can interact with WhatsApp directly.
 
 ### 6.3 LangChain (Python)
 
