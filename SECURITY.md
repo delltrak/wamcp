@@ -4,6 +4,7 @@
 
 | Version | Supported          |
 |---------|--------------------|
+| 2.x     | Yes                |
 | 1.x     | Yes                |
 | < 1.0   | No                 |
 
@@ -13,8 +14,8 @@
 
 If you discover a security vulnerability in WA MCP, please report it responsibly:
 
-1. **Email**: Send details to **security@wamcp.dev**
-2. **Subject**: Include "WA MCP Security" in the subject line
+1. **Report privately**: open a [private security advisory](https://github.com/delltrak/wamcp/security/advisories/new) on GitHub
+2. **Title**: Start the title with "WA MCP Security"
 3. **Details**: Provide as much information as possible:
    - Description of the vulnerability
    - Steps to reproduce

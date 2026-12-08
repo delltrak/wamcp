@@ -507,6 +507,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   other 4xx responses fail permanently. Retries use capped exponential backoff with jitter and
   honor a capped `Retry-After` minimum when provided.
 
+### Documentation
+
+- Added the MIT `LICENSE` file, a shorter README with a Grok Bot section (outbound MCP tools and the
+  inbound `grok-bot` webhook preset), and split the reference material into `docs/TOOLS.md`,
+  `docs/EVENTS.md`, `docs/CONFIGURATION.md`, `docs/DEPLOYMENT.md`, `docs/ARCHITECTURE.md` and
+  `docs/INTEGRATIONS.md`.
+- Documented 26 registered tools that were missing from the README and API reference, and the six
+  `instance.*` lifecycle notifications in the event table. The server registers 195 tools (192 by
+  default, plus 3 per-instance webhook tools) and forwards 28 event types.
+- Renamed `CLAUDE.md` to `AGENTS.md`, pointed security reports at GitHub Security Advisories, and
+  corrected the repository links in the issue template configuration and `CONTRIBUTING.md`.
+
 ## [2.0.0] - 2026-09-18
 
 Dependency modernization after ~6.5 months of drift. Closes 4 critical and 17 high

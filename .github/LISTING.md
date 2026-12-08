@@ -3,15 +3,15 @@
 ## Descriptions
 
 ### One-liner (under 100 chars)
-WhatsApp MCP server: 61 tools, 10 resources, 12 events for AI agents. Baileys + Cloud API.
+WhatsApp MCP server: 195 tools, 10 resources, 28 events for AI agents. Baileys + Cloud API.
 
 ### Short description (under 300 chars)
-WA MCP is a Model Context Protocol server that gives AI agents full access to WhatsApp. 61 tools for messaging, groups, contacts, profiles, status, and newsletters. Dual-channel support (Baileys + Meta Cloud API), multi-instance, rate limiting, Docker-ready. Connect your agent and go.
+WA MCP is a Model Context Protocol server that gives AI agents full access to WhatsApp. 195 tools for messaging, groups, communities, contacts, profiles, status, and newsletters. Dual-channel support (Baileys + Meta Cloud API), multi-instance, rate limiting, Docker-ready. Connect your agent and go.
 
 ### Feature bullet points (for directory listings)
-- 61 MCP tools across 9 domains (messaging, groups, contacts, profile, status, newsletters, calls)
+- 195 MCP tools across 17 domains (messaging, groups, communities, contacts, profile, status, newsletters, calls, and more)
 - 10 MCP resources exposing WhatsApp state via `whatsapp://` URIs
-- 12 real-time notification types via SSE (messages, typing, groups, calls, connection)
+- 28 real-time notification types via SSE (messages, typing, groups, calls, connection)
 - Dual-channel: Baileys (WhatsApp Web) + Meta Cloud API, same unified interface
 - Multi-instance: run 1-50 WhatsApp numbers from a single server
 - Full media support: images, video, audio, documents, polls, reactions, view-once
@@ -116,7 +116,7 @@ Use this when submitting to directories:
 
 ```markdown
 ### [WA MCP](https://github.com/delltrak/wamcp)
-WhatsApp MCP server with 61 tools, 10 resources, and 12 real-time events.
+WhatsApp MCP server with 195 tools, 10 resources, and 28 real-time events.
 Dual-channel (Baileys + Cloud API), multi-instance, rate limiting, Docker-ready.
 ```
 

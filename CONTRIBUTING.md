@@ -12,7 +12,7 @@ Thanks for your interest in contributing to WA MCP! This guide will help you get
 
 ```bash
 # Clone the repository
-git clone https://github.com/wamcp/wamcp.git
+git clone https://github.com/delltrak/wamcp.git
 cd wamcp
 
 # Install dependencies
@@ -36,7 +36,7 @@ src/
 ├── index.ts                     # Entry point (HTTP/stdio)
 ├── constants.ts                 # Defaults and limits
 ├── server/mcp.ts                # MCP server setup
-├── tools/                       # 61 MCP tools (one file per domain)
+├── tools/                       # 195 MCP tools (one file per domain)
 ├── resources/                   # 10 MCP resources (one file per domain)
 ├── notifications/events.ts      # 12 event types
 ├── channels/
@@ -129,8 +129,8 @@ chore: update dependencies
 
 ## Reporting Bugs
 
-Use the [bug report template](https://github.com/wamcp/wamcp/issues/new?template=bug_report.yml) to report bugs. Include your Node.js version, WA MCP version, channel type, and transport.
+Use the [bug report template](https://github.com/delltrak/wamcp/issues/new?template=bug_report.yml) to report bugs. Include your Node.js version, WA MCP version, channel type, and transport.
 
 ## Suggesting Features
 
-Use the [feature request template](https://github.com/wamcp/wamcp/issues/new?template=feature_request.yml) or start a [discussion](https://github.com/wamcp/wamcp/discussions) for broader ideas.
+Use the [feature request template](https://github.com/delltrak/wamcp/issues/new?template=feature_request.yml) or start a [discussion](https://github.com/delltrak/wamcp/discussions) for broader ideas.
