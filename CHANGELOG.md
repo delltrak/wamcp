@@ -55,6 +55,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Updated transitive production dependencies within the ranges already required by
+  `@modelcontextprotocol/sdk`, `@whiskeysockets/baileys`, `ajv`, and `socks`: `cross-spawn`
+  7.0.6 → 7.1.2, `ws` 8.21.3 → 8.23.1, `hono` 4.13.8 → 4.13.24, `@hono/node-server` 2.1.1 →
+  2.1.11, `fast-uri` 3.1.8 → 3.1.9, and `ip-address` 10.7.2 → 10.7.7. This clears the production
+  audit findings GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f, and
+  GHSA-37g9-w4hg-h9qr, plus the moderate advisories in the four other packages. Baileys stays on
+  7.0.0-rc14.
+
 - Baileys version discovery and maintenance refreshes now use the current WhatsApp Web revision
   instead of the potentially stale version advertised by the Baileys repository, avoiding rejected
   connections when the revisions diverge. A failed live lookup preserves the existing cache without
