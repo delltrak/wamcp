@@ -46,6 +46,8 @@ It runs two interchangeable backends:
 - **Baileys** (WhatsApp Web): pair a personal or business number with a QR code or pairing code.
 - **Meta Cloud API**: the official WhatsApp Business Platform.
 
+What changed in each version, in short: [WHATSNEW.md](WHATSNEW.md). Every change: [CHANGELOG.md](CHANGELOG.md).
+
 ```
 AI agent  ←→  MCP  ←→  WA MCP  ←→  WhatsApp (Baileys or Cloud API)
 ```
